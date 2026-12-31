@@ -146,7 +146,7 @@ The low-sales group showed a higher average calculated profit margin than the hi
 
 ## Dashboard Preview
 
-![Vendor Performance Dashboard]([images/dashboard_screenshot.png](https://github.com/pravin-kamble11/vendor-performance-analysis/blob/main/images/dashboard.png))
+![Vendor Performance Dashboard](https://github.com/pravin-kamble11/vendor-performance-analysis/blob/main/images/dashboard.png)
 
 *Interactive Power BI dashboard available in the `dashboard` folder.*
 
