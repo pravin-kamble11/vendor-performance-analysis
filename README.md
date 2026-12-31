@@ -1,7 +1,3 @@
-# vendor-performance-analysis
-Retail inventory and vendor performance analysis using Python, SQL (SQLite), and Power BI to evaluate sales, purchasing patterns, profitability, and inventory performance.
-
-
 # Vendor Performance Analysis – Retail Inventory & Sales
 
 An end-to-end data analytics project focused on evaluating vendor performance, purchasing patterns, brand profitability, and inventory efficiency using Python, SQL, and Power BI.
